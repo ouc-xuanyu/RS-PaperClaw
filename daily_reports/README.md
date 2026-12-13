@@ -2,6 +2,50 @@
 
 最近三天日报（最新在前）：
 
+# [20261108](./202611/20261108.md)
+## 📌 今日概况
+
+今日共检索候选论文 94 篇；关键词+LLM 智能匹配遥感交叉论文 15 篇；最终纳入日报 15 篇。
+
+今日研究趋势显示，遥感AI正从单一模型构建转向多维度评估与领域适配。一方面，多个工作聚焦于基础模型在特定场景（如甚高分辨率影像、SAR、热带农业）的基准测试与领域专用化，强调跨域泛化和语义一致性。另一方面，视觉语言模型与多智能体系统在遥感问答、灾害响应和城市规划等任务中加速落地，同时生成式AI和训练免费框架为土地覆盖制图与光伏板提取提供新思路。此外，卫星调度与多分辨率搜索等决策优化问题也引入大语言模型辅助。
+
+## ✨ 今日亮点
+
+- 基础模型评估成为热点，涵盖甚高分辨率、SAR和热带作物分割等场景。
+- 视觉语言模型与多智能体系统在遥感问答、灾害响应和城市规划中加速应用。
+- 生成式AI与训练免费框架推动土地覆盖制图和光伏板提取的零样本落地。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261105] When GeoFMs Meet VHR: Benchmarking Foundation Models on Very High Resolution Earth Observation Imagery | Kshitij Raj Sharma, Adorni Pierre, Pham Minh-Tan, Tiede Dirk, Lefèvre Sébastien | Universit\'e Bretagne Sud, IRISA, France；University of Salzburg, Department of Geoinformatics, Austria；UiT The Arctic University of Norway, Troms, Norway | 系统评测地理基础模型在甚高分辨率遥感影像上的迁移性能与局限性。 | [#79](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/79) |
+| [20261104] Benchmarking Fine-Grained Visual Reasoning for Remote Sensing in Urban Management | Zhang Jiawei, Cai Rizhao, Guan Dayan | School of Electronics and Information Engineering, Harbin Institute of Technology | 构建面向城市管理的遥感细粒度视觉推理基准，评估多模态大模型能力。 | [#80](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/80) |
+| [20261104] XuanJian-DINOSAR: A SAR Foundation Model Based on Global and Local Semantic Consistency | Wu Chunxiao, Huang Huixin, Pan Jialei, Liang Qiang, Wu Tao, Wu Cheng, Huang Long, Li Yuanji, Cheng Qiang, Liu Aifang, Xia Linghao, Zhang Rui | National Key Laboratory of Radar Detection and Sensing, Nanjing 210039 | 提出基于全局与局部语义一致性的SAR基础模型，融合DINOv2与掩码图像建模。 | [#81](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/81) |
+| [20261104] Generative AI for urban planning: synthesizing land-use maps with satellite imagery via DualControlNet | Song Qingqi, Chen Yuzhou, Hu Lingqian, Wang Shenhao | Department of Urban and Regional Planning, University of Florida；College of Architecture, Texas A&M University | 利用DualControlNet从卫星影像生成土地利用图，辅助城市规划。 | [#82](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/82) |
+| [20261103] GeoDIVE: Geospatial Descent Informed by Value Estimation | Iqbal Hamza, Cher Dan, Xing Eric, Kolouju Pranavi, Stylianou Abby, Pless Robert, Jacobs Nathan | Saint Louis University, USA；The George Washington University, USA；open-vocabulary text queries, GeoDIVE matches exhauscity block warrants descent before any school is visible；resolution, and a school hiding in one of its children barely | 提出GeoDIVE，基于价值估计的多分辨率地理空间搜索方法。 | [#83](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/83) |
+| [20261103] PLANTEUR: A Crop-Type Segmentation Benchmark for Tropical Regions | Wolters Piper, Tseng Gabriel, Bastani Favyen, Redmon Joseph, Zhang Yawen, Sablon Hadrien, Shah Ando | Allen Institute for AI | 发布热带地区作物类型分割基准，强调跨区域泛化评估。 | [#84](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/84) |
+| [20261103] High-fidelity training-free photovoltaic module mapping from multi-view UAV imagery | Duan WenHao, Chen Qi, Zhang Penglei, Deng Ruizhe, Guo Zhiling, Zhang Haoran, Chen Yuntian | School of Geography and Information Engineering, China University of Geosciences；Ningbo Institute of Digital Twin, Eastern Institute of；Zhejiang Key Laboratory of Industrial Intelligence and Digital Twin, Eastern Institute of；Department of Building Environment and Energy Engineering, The Hong Kong；Polytechnic University, Kowloon, Hong Kong, China；School of Urban Planning and Design, Peking University, Shenzhen, 518055, China | 提出无需训练的多视角无人机光伏组件高保真制图框架。 | [#85](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/85) |
+| [20261103] GeoFaham: Domain-Specialized Multi-Agent Geospatial Analytics for Disaster Response | Muhammad Sohail Danish, Gilles Q. Hacheme, Zaytar Akram, Satej S. Soman, Becker-Reshef Inbal, Juan Lavista Ferres, Khan Salman, Girmaw Abebe Tadesse | AI for Good Lab；Microsoft AI for Good Lab；Mohamed bin Zayed University of Artificial Intelligence；For example, determining whether hospitals near a flood remain potentially accessible requires | 构建领域专用多智能体地理空间分析系统，用于灾害响应。 | [#86](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/86) |
+| [20261103] Large Language Model-Assisted Adaptive Heuristic Search for Agile Earth Observation Satellite Scheduling | Wang He, Liu Yeye, Li Ruijie, Jiang Xuemei, Wu Junyu, Lining Liu Zhuoqi Man, Li Tao, Song Yanjie | College of Intelligent Science and Engineering, Harbin Engineering University, Harbin, China (；School of Electrical and Control Engineering, North University of China, Taiyuan, China (；State Key Laboratory-Robot Research Institute, HIT, Harbin, Heilongjiang,, China (；School of Information Science and Technology, Dalian Maritime University, Dalian, China ( | 利用大语言模型辅助自适应启发式搜索，求解敏捷对地观测卫星调度。 | [#87](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/87) |
+| [20261103] OSGR: Observation-Support Graph Reasoning for Earth Observation Question Answering | Yu Dazhou, Wang Zerong, Bao Riyang, Li Longxiang, Liu Yang, Zhao Liang | Emory University；Georgia State University | 提出观测支持图推理方法，增强对地观测问答中的时空约束建模。 | [#88](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/88) |
+| [20261102] ASCoR: Asymmetric Semantic-Spatial Learning for Remote Sensing Domain Generalization | Wang Zitong, Lyu Shuchang, Li Meng, Wang Qiang, Cheng Guangliang, Shi Zhenwei | Beihang University；University of Science and Technology Beijing；University of Liverpool；Guangdong Electronic Information Engineering Research Institute, University of Electronic Science and Technology of China | 提出非对称语义-空间学习框架，提升遥感语义分割的域泛化能力。 | [#89](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/89) |
+| [20261102] EO-Jev: Decision Model for Earth Observation | Mohamed Atef Abouelhadid, Diaa Addeen Abuhani, Muhammad Akhtar Munir, Fahad Shahbaz Khan, Khan Salman | Mohamed Bin Zayed University of Artificial Intelligence；Massachusetts Institute of Technology；Australian National University；Linköping University Sweden | 构建面向对地观测的决策模型EO-Jev，结合视觉语言模型与低秩微调。 | [#90](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/90) |
+| [20261102] ArabGeoText: Tool-Augmented Vision-Language Models for Arabic Geospatial Text Spotting | Bazi Yakoub, Alsaleh Sarah, Mohamad M. Al Rahhal, Mohamed A. Mekhtiche, Zuair Mansour | the Computer Engineering Department, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia (；the Applied Computer Science Department, College of Applied Computer Science, King Saud University, Riyadh, Saudi Arabia ( | 发布阿拉伯语地理空间文本定位基准，并采用工具增强视觉语言模型。 | [#91](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/91) |
+| [20261102] Bridging Low-Level Image Fusion and High-Level Semantic Understanding | Dong Guangyuan, Shen Lingdong, Zhang Xudong, Jing Haodong, Wang Haoyu, Li Zihao, Ying Zonghao, Song Ziyu, Liu Shenghao, Luo Jiachen, Zhang Hao | Peking University；Xi'an Jiaotong University；Nankai University；Institute of Automation, Chinese Academy of Sciences | 桥接低层图像融合与高层语义理解，实现语言条件生成与对比学习。 | [#92](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/92) |
+| [20261102] Latent Spectral Prompting for Multimodal Hyperspectral Object Tracking | Cai Wangshu, Zhou Jun, Wang Lei, Mohammad Aminul Islam, Han Xu, Paliwal Kuldip | Griffith University, Australia；East China Normal University, China；Bangladesh Agricultural University, Bangladesh | 提出潜在光谱提示方法，弥合RGB与高光谱域差距以提升目标跟踪。 | [#93](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/93) |
+
+## 🔎 观察
+
+- 基础模型评测从通用性能转向场景化诊断，甚高分辨率与SAR等专用基准将推动模型选型与改进。
+- 视觉语言模型与智能体系统正从问答走向决策与调度，但领域知识注入和可解释性仍是落地关键。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261025](./202610/20261025.md)
 ## 📌 今日概况
 
@@ -61,76 +105,6 @@ Powered by OpenClaw🦞
 
 - 多模态大模型正从通用解译向判别性场景分类渗透，但推理效率与领域适配仍是瓶颈。
 - 遥感基础模型评估开始纳入生态公平性维度，提示数据偏差可能影响下游任务可靠性。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261004](./202610/20261004.md)
-## 📌 今日概况
-
-今日共检索候选论文 154 篇；关键词+LLM 智能匹配遥感交叉论文 33 篇；最终纳入日报 32 篇。
-
-今日论文呈现两条主线：一是On-Policy Distillation（OPD）在语言、视觉语言、扩散与流模型中的密集拓展，覆盖多教师组合、反事实注意力、无偏Top-k估计等机制改进；二是遥感与地理空间智能持续升温，涉及高光谱基础模型、概念瓶颈可解释性、灾害制图与视频问答等任务。此外，智能体记忆与安全、HPC智能体系统等方向也有新探索，整体体现从单一模型压缩向跨模态、跨任务知识迁移与系统化部署演进的趋势。
-
-## ✨ 今日亮点
-
-- On-Policy Distillation密集涌现，覆盖语言、视觉语言、扩散与流模型等多模态场景
-- 遥感基础模型与可解释方法并进，高光谱分割与概念瓶颈受关注
-- 智能体记忆研究转向隐私、安全与检索效率等系统性问题
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261001] Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models | Schiff Yair, Belhasin Omer, Uziel Roy, Rusanovsky Matan, Zilberstein Ran, Arriola Marianne, Turok Gilad, Wang Guanghan, Kuleshov Volodymyr, Elad Michael | Cornell University | 提出Clock Diffusion，用位置相关噪声调度实现高效半自回归连续扩散语言模型，支持变长生成。 | [#32](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/32) |
-| [20260930] Less Data, Better Timing: Student-Curriculum Coupling for VLM On-Policy Distillation in Temporal Video Grounding | Qiu Jiacheng, Kim Yunsoo, Xu Ruichen, Luo Jian, Petar M. Djurić, Mofakham Sima | State University of New York at Stony Brook；on-policy distillation (OPD) trains the student on its own generated trajectories using dense tokenlevel teacher feedback (Lu & Thinking Machines Lab, 2025; Agarwal et al., 2024; Li et al., 2026c) | 面向时序视频定位，提出学生-课程耦合的VLM在策略蒸馏，以更少数据获得更好时序对齐。 | [#33](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/33) |
-| [20260930] DiffWAM: A Fast and Efficient Navigation World Action Model | Zhu Mo, Wu Yuze, Huang Xijie, Cui Xiao, Gao Fei, Zhou Xin | Zhejiang University | DiffWAM将视频基础模型与几何条件结合，构建快速高效导航世界动作模型用于无人机导航。 | [#34](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/34) |
-| [20260930] GFD-OPD: Guidance-Folded On-Policy Distillation of Diffusion Models Across Scales | Zhang Zhenxing, Teng Jiayan, Wu Wenxu, Yang Zhuoyi, Xu Jiazheng, Zheng Wendi, Tang Jie, Guo Dan, Wang Meng | Hefei University of Technology；Tsinghua University | GFD-OPD将无分类器引导折叠进在策略蒸馏，实现跨尺度扩散模型压缩与知识迁移。 | [#35](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/35) |
-| [20260930] OP-CAD: On-Policy Clean-Audio Distillation for Robust Audio-Visual Reasoning | Shui Xingming, Chen Dapeng, Liu Bowei, Tian Jingqi, Li Minfu, Yi Kun, Hong Jiapeng, Tang Yansong | Tsinghua Shenzhen International Graduate School, Tsinghua University；Independent Researcher * | OP-CAD提出在策略干净音频蒸馏，提升噪声环境下音视频推理的鲁棒多模态理解能力。 | [#36](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/36) |
-| [20260930] Distill the Visual Evidence, Not Just the Answer: Cross-World On-Policy Distillation for Vision-Language Models | Sun Yuanhao, Ji Huawei, Ding Jiaxin, Fu Luoyi, Wang Xinbing | Shanghai Jiao Tong University, Shanghai, China | 跨世界在策略蒸馏强调蒸馏视觉证据而非仅答案，提升视觉语言模型的证据 grounding 能力。 | [#37](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/37) |
-| [20260930] Towards Efficient HPC Systems for Agents: Challenges and Opportunities | Zheng Yunjia, Bintang Dwi Marthen, Pan Zachary, Li Minghao, Singh Raminder, Joshi Manasvita, Yu Minlan, Yang Juncheng | Harvard University Harvard University Harvard University；Harvard University Harvard FAS Research Computing Harvard FAS Research Computing；Harvard University Harvard University；of carrying out multi-step research and software-engineering；we observe agents participating directly in the research loop | 面向智能体的高效HPC系统研究，刻画编码智能体工作负载并探讨调度与I/O挑战。 | [#38](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/38) |
-| [20260929] Aperture: Training-Free Multiscale Concept Bottlenecks for Remote Sensing | Mondal Rishabh, Batra Nipun, Mall Utkarsh | Indian Institute of Technology Gandhinagar, India；Mohamed bin Zayed University of Artificial Intelligence, UAE | Aperture提出免训练多尺度概念瓶颈方法，为遥感图像提供可解释的视觉推理路径。 | [#39](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/39) |
-| [20260929] Dr. OPD: Learning What to Follow for Optimal On-Policy Distillation of Large Language Models | Wang Zhenyu, Wang Tianze, Zhang Linjun, Hu Yifan | Department of Statistics, Rutgers University | Dr. OPD用双层优化学习该跟随哪些token，实现更优的大语言模型在策略蒸馏。 | [#40](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/40) |
-| [20260929] PolyOCR-Venus: Unified OCR Foundation Models for Text-Centric Visual Intelligence | Team GuangJian, Huang Kaili, Zhang Yongshuo, Fu Bingtao, Jiang Changjiang, Qu Chenfan, Zhang Chenfeng, Cui Fangming, Zhang Gaoyang, Xie Jiangwei, Li Jianshu, Huang Jing, Bai Jingwen, Fang Mingqi, Fang Tao, Zhang Weihong, Du Wenbo, Bai Xiongfei, Zhu Xuekang, ..., Wang Weiqiang | Ant Group | PolyOCR-Venus构建统一OCR基础模型，以能力引导策略优化提升文本中心视觉智能。 | [#41](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/41) |
-| [20260929] LEGO-OPD: Factorized Teacher Composition for Multimodal On-Policy Distillation | Shin Jaeyun, Chang Hangeol, Jong Chul Ye | Korea Advanced Institute of Science and Technology (KAIST) | LEGO-OPD以贝叶斯分解组合多教师，实现多模态在策略蒸馏中的因子化教师融合。 | [#42](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/42) |
-| [20260929] Beyond Prompt Count: How Data Shapes Transfer in On-Policy Distillation | Wang Jiaxuan, Lyu Jiafei, Cai Yuchen, Wu Siye, Wang Pengyuan, Liu Jiashun, Cheng Xiang, Yang Kai, Chen Yangkun, Yang Saiyong, Guo Lan-Zhe | State Key Laboratory of Novel Software Technology, Nanjing University；School of Intelligence Science and Technology, Nanjing University；LLM Department, Tencent RUC | 研究数据如何塑造在策略蒸馏中的迁移，指出提示数量之外的数据质量与对齐更关键。 | [#43](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/43) |
-| [20260929] HyperSAM: A Promptable Foundation Model for Hyperspectral Remote Sensing | Pang Li, Wu Xinqiao, Yao Jing, Ghamisi Pedram, Zhou Jun, Chen Zhengchao, Meng Deyu, Cao Xiangyong | School of Mathematics and Statistics, Xi'an Jiaotong University, Xi'an, China (；the Faculty of Electronic and Information Engineering, Xi'an Jiaotong University, Xi'an, China (；State Key Laboratory of Remote Sensing and Digital Earth, Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China (；Faculty of Electrical and Computer Engineering, University of Iceland, 101 Reykjavik, Iceland (；School of Information and Communication Technology, Griffith University, Nathan, QLD, Australia (；School of Computer Science and Technology, Xi'an Jiaotong University, Xi'an, China ( | HyperSAM将SAM范式扩展至高光谱遥感，通过光谱适配与数据合成实现可提示分割。 | [#44](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/44) |
-| [20260929] Beyond Compression: Diagnosing How Post-Training Changes Mathematical Reasoning | Li Hongyang, Zhu Yiming, Li Xiao, Wu Caesar, Mammar Said, Bouvry Pascal | University of Luxembourg；Université Paris-Saclay | 诊断后训练对数学推理的影响，发现压缩之外在策略蒸馏对Pass@K有显著改变。 | [#45](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/45) |
-| [20260929] Learning from Think-Mode Advantage via On-Policy Distillation | Ren Wanqi, Wang Jianxiang, Liu Danxuan, Ding Linyi, Tou Huaixiao | ByteDance | 利用思考模式优势进行在策略蒸馏，从中间推理轨迹中提取监督以提升LLM推理。 | [#46](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/46) |
-| [20260929] XRepoSkill: Learning Transferable Skills for Software Engineering Agents | Guo Yaoqi, Zhou Haoyang, Zhang Jiayi, Zhang Yiran, Liu Yang, Chen Qiuyuan, Lin Qiang, Dong Hande, Jie M. Zhang, Chen Zhenpeng | Nanyang Technological University；Tsinghua University；King's College London | XRepoSkill从轨迹中提取可迁移技能，提升软件工程智能体解决仓库级问题的能力。 | [#47](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/47) |
-| [20260929] UpliftMem: Learning Set-Level Uplift for Agent Memory Retrieval | Liang Mengkun, Qiang Haoran, Liu Guannan, Wu Junjie | MIIT Key Laboratory of Data and Decision Intelligence；Beihang University | UpliftMem将提升建模引入智能体记忆检索，以集合级学习优化记忆选择的信息增益。 | [#48](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/48) |
-| [20260928] Understanding LLM Parameter Update Sparsity through the Lens of Fisher | Zhang Yufan, Mukherjee Sagnik, Peng Hao | University of Illinois Urbana-Champaign | 从Fisher信息视角理解LLM参数更新稀疏性，为后训练与强化学习提供理论解释。 | [#49](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/49) |
-| [20260928] GeoOutageBench: Benchmarking Ambiguity-aware, Ontology-grounded Geospatiotemporal KGQA for Multimodal Power Outage and Resilience Analysis | Ethan D. Frakes, Kvien Amy, Kundu Rishabh, Mehdi Redad, Van D. Tran, Vibha S. Mandayam, Kristopher O. Davis, Erika I. Barcelos, Roger H. French, Wu Yinghui, Li Mengjie | University of Central Florida University of Central Florida Case Western Reserve University；Case Western Reserve University Case Western Reserve University Case Western Reserve University；University of Central Florida Case Western Reserve University Case Western Reserve University；Case Western Reserve University University of Central Florida | GeoOutageBench构建歧义感知、本体驱动的时空知识图谱问答基准，用于停电韧性分析。 | [#50](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/50) |
-| [20260928] ReVA: A Scene-Centric Dataset Beyond Repetition for Remote Sensing Video Question Answering | Yao Zhen, Wang Likai, Yang Yuming, Zheng Zhihao, Lang Bo, Tang Qiuyu, Sheng Jialu, Xu Jingqi, Yang Yuehai, Barker Jumal, Ying Xiaowen, Mooi Choo Chuah | Lehigh University；University of Southern California；Qualcomm AI Research | ReVA提出场景中心遥感视频问答数据集，超越重复模式以促进时空推理研究。 | [#51](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/51) |
-| [20260928] PIVOT: Pivot-Aware On Policy Self Distillation for Multi-Turn VLM Agents | Zhou Jiazhou, Zhou Hu, Chen Yucheng, Qu Jinyuan, Chen Ying-Cong, Zhang Lei | AI Thrust, The Hong Kong University of Science and Technology (Guangzhou)；International Digital Economy Academy (IDEA)；The Hong Kong Polytechnic University；MedVisAI Lab, Lee Kong Chian School of Medicine；Nanyang Technological University, and Centre of AI in Medicine；Tsinghua University；Work done during an internship at IDEA Research | PIVOT面向多轮VLM智能体，提出枢轴感知在策略自蒸馏以改进信用分配。 | [#52](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/52) |
-| [20260928] EP-Mem: Elastic Privacy Memory for Social Relationship-Aware LLM Agents | Sun Fengzhou, Zhang Yuan, Yu Xintong, Yan Jinyao | State Key Laboratory of Media Convergence and Communication, Communication University of China, Beijing, China | EP-Mem为社交关系感知LLM智能体设计弹性隐私记忆，支持用户可配置的信息披露控制。 | [#53](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/53) |
-| [20260928] CapField-OPD: Learning Continuous Capability Fields via Joint-Anchored Multi-Teacher On-Policy Distillation for Flow Models | Ling Pengyang, Bu Jiazi, Zhou Yujie, Wang Yibin, Lai Zeqiang, Ma Xiaoxiao, Jin Yi, Chen Huaian, Zang Yuhang | University of Science and Technology of China；Shanghai Jiao Tong University；Fudan University；The Chinese University of Hong Kong；Shanghai Artificial Intelligence Laboratory | CapField-OPD通过联合锚定多教师在策略蒸馏，为流模型学习连续能力场与可控生成。 | [#54](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/54) |
-| [20260928] Counterfactual Attention Policy Distillation for Temporal Video Grounding | Ju Shaobo, Yu Haiyang, Wu Xuecheng, Wu Qiong, Wang Jiacong, Shi Fan, Peng Jun, Zhou Yiyi | Key Laboratory of Multimedia Trusted Perception and Efficient Computing；Fudan University；MMLab, The Chinese University of Hong Kong；University of the Chinese Academy of Sciences | 提出反事实注意力策略蒸馏，用于时序视频定位，强化关键帧与查询的因果对齐。 | [#55](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/55) |
-| [20260928] Preference-Guided Adaptation for Open-Vocabulary Semantic Segmentation via Prompt Disagreement | Jang Hyun-Kurl, Kim Jihun, Yoon Kuk-Jin | Visual Intelligence Lab | 利用提示分歧进行偏好引导适配，提升开放词汇语义分割的跨域泛化能力。 | [#56](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/56) |
-| [20260928] Decoding the Disaster: Multi-Task Geospatial Reasoning with Vision-Language Models and Crowdsourced Imagery for Disaster Mapping | Yin Wenping, Desuer Fabian, Liu Ziqi, Mou Naixia, Li Weijia, Ghamisi Pedram, Xiao Xiang Zhu, Li Hao | College of Geodesy and Geomatics, Shandong University of Science and Technology, Qingdao, China (；the Professorship of Big Geospatial Data Management, School of Engineering and Design, Technical University of Munich, Munich,, Bavaria, Germany (；State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University, Wuhan, China (；the Tsinghua Shenzhen International Graduate School, Tsinghua University, Shenzhen, China. (；University of Iceland, Faculty of Electrical and Computer Engineering, Reykjavik 102, Iceland (；the Chair of Data Science in Earth Observation, Technical University of Munich, Munich, Germany；Department of Geography, National University of Singapore, Singapore, Singapore ( | 结合视觉语言模型与众包影像进行多任务地理空间推理，服务灾害制图与跨视角定位。 | [#57](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/57) |
-| [20260928] Unbiased Top-$k$ Estimation for On-Policy Distillation | Meng Linjian, Gan Siyuan, Li YuHan, Wang Xiran, Ding Ziyang, Gou Ditang, Wu Yiming, Zhao Zhen | Shanghai Artificial Intelligence Laboratory, Shanghai, China；State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing, China；and Lab 2025) is becoming an important component of large | 针对在策略蒸馏提出无偏Top-k估计方法，缓解反向KL散度估计中的偏差问题。 | [#58](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/58) |
-| [20260928] From Static to Dynamic: On-Policy Distillation from Image to Video Diffusion Models | Jiang Bingqing, Luo Li, Yu Zichao, Han Yujin, Su Zhaolong, Zou Difan | University of Hong Kong；Cornell University | 将在策略蒸馏从图像扩散扩展到视频扩散，通过潜空间对齐保持运动一致性。 | [#59](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/59) |
-| [20260928] Stashbird: Efficient Speaker-Indexed Memory for Conversational Agents | Biringa Chidera, Yannul Lucas, Wang Xiaowen, Ayala Marco, Yi Nicholas, Moyse Alex, Manchanda Nishant, Gupta Vivek | Microsoft | Stashbird为对话智能体设计说话人索引记忆，提升多说话人场景下的记忆检索效率。 | [#60](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/60) |
-| [20260928] When Does Selection Replace Extraction? A Pre-Registered Test of Agent Memory with a Typed Decision Model | Sharma Rishabh, Lall Rishika | Independent Researcher | 通过预注册实验检验智能体记忆中选择何时替代抽取，提出类型化决策模型。 | [#61](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/61) |
-| [20260928] From Attack Success to Attack Severity: Counterfactual Memory Attacks on LLM Agents | Zou Mingxi, Liang Langzhang, Wang Zhuo, Zhao Yiyang, Qu Lizhen, Xu Zenglin | Shanghai Academy of AI for Science (SAIS)；Fudan University；Monash University | 从攻击成功到攻击严重性，研究反事实记忆攻击对LLM智能体持久记忆的威胁。 | [#62](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/62) |
-| [20260928] K-OPSD: Verifiable On-Policy Self-Distillation for Post-Training Vision-Language Models on AEC Drawings | Bai Yunfei, Chionna Enrico, Amol Akash, Kawaljit Singh KC, Tinnemeyer Joern | Amazon Web Services | K-OPSD面向AEC图纸，提出可验证在策略自蒸馏后训练视觉语言模型，提升工程图理解。 | [#63](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/63) |
-
-## ⚠️ 未纳入日报的匹配论文
-
-以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
-
-| 标题 | arXiv | 失败原因 |
-|------|-------|----------|
-| Improving OCR Faithfulness via Gated and Attenuated On-Policy Distillation | [2609.38282v1](https://arxiv.org/abs/2609.38282v1) | 质检未通过: 单位为空或无效 |
-
-
-## 🔎 观察
-
-- On-Policy Distillation正从语言模型向多模态、扩散与流模型快速扩散，成为后训练与压缩的通用范式。
-- 遥感AI研究同时追求基础模型规模化与可解释性，高光谱、灾害与视频问答等任务呈现多模态融合趋势。
 
 ---
 
