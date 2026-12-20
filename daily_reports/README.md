@@ -2,6 +2,46 @@
 
 最近三天日报（最新在前）：
 
+# [20261213](./202612/20261213.md)
+## 📌 今日概况
+
+今日共检索候选论文 94 篇；关键词+LLM 智能匹配遥感交叉论文 11 篇；最终纳入日报 11 篇。
+
+今日研究聚焦超高分遥感与多模态大模型的效率优化，多篇工作通过视觉token重分配或仿生注视机制降低计算冗余。可信AI成为新热点，针对变化描述中的幻觉问题提出语义引导抑制框架。地理空间基础模型持续演进，涵盖地形精化、表示融合与时序适应，并出现面向训练过程的自动化评估体系。开放词汇变化定位与跨模态（光学-SAR-文本） grounding 拓展了遥感解译的任务边界。
+
+## ✨ 今日亮点
+
+- GeoFocus与FOVIS分别以注意力引导和仿生注视实现超高分VQA的token高效重分配。
+- 变化描述引入语义引导框架抑制对象级幻觉，推动可信遥感AI发展。
+- 地理空间基础模型向地形精化、多源表示融合与卫星时序适应等方向延伸。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261210] GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA | Chen Yuzeng, Dai Pengyu, Wang Junjue, Chen Hongruixuan, Song Jian, Xia Junshi, Yokoya Naoto | Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, 277-8561, Chiba, Japan | GeoFocus将视觉token重分配至MLLM关注区域，实现免训练超高分遥感VQA。 | [#95](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/95) |
+| [20261210] Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images | Xie Zhongxiang, Miao Shuangxi, Guan Pinzhou, Zeng Yelu, Su Wei, Huang Jianxi, Ghamisi Pedram, Jón Atli Benediktsson, Yao Jing | the Col- lege of Land Science and Technology, China Agricultural University, Beijing, China (zx；the Aerospace Information Research Institute, Chinese that explicitly assesses object-level hallucination | 提出语义引导框架，通过非对称变化感知抑制遥感变化描述中的对象级幻觉。 | [#96](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/96) |
+| [20261208] FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning | Zhou Yunqi, Jiang Chengjie, Zheng Haowen, Wang Xitian, Xu Shouzheng, Long Zexing, Shi Letian, Fan Xiaofeng, Yan Jiafeng, Zhao Sihang, Yuan Chun, Li Jing | Central University of Finance and Economics；Tsinghua University；Peking University；China Agricultural University；East China Normal University | FOVIS采用仿生注视视觉与token选择策略，提升超高分遥感推理效率。 | [#97](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/97) |
+| [20261208] High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings | Hwang Jimin, Song Hunsoo | School of Civil Engineering, Chungbuk National University | 利用地理空间基础模型嵌入与残差学习，从全球高程产品精化高分辨率地形。 | [#98](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/98) |
+| [20261208] Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation | Christopoulos Dionysis, Psomas Bill, Spanos Sotirios, Marsocci Valerio, Ntouskos Valsamis, Tolias Giorgos, Karantzalos Konstantinos | National Technical University of Athens；VRG, FEE, Czech Technical University in Prague；Mercatorum University | 面向地球观测的开放词汇变化定位，借助视觉语言模型实现文本引导变化检测。 | [#99](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/99) |
+| [20261208] PinMix: Image-Guided Coordinate-based Fusion of Geospatial Foundation Representations | Jia Yuru, Marsocci Valerio, Vergauwen Maarten, Nascetti Andrea | KTH Royal Institute of Technology；European Space Agency, -lab | PinMix以图像引导坐标网络融合多源地理空间基础表示，服务密集预测任务。 | [#100](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/100) |
+| [20261207] Parallel Instance Decoding for Language-Guided Localization in Aerial Images | Patle Shubham, Muhammad Zaigham Zaheer, Fiaz Mustansar, Hanoona Abdul Rasheed, Fahad Shahbaz Khan, Khan Salman | Mohamed bin Zayed University of Artificial Intelligence；IBM Research | 面向航空图像语言引导定位，提出并行实例解码方法提升推理效率。 | [#101](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/101) |
+| [20261207] Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series | Philipps Jan, Büyüktaş Barış, Demir Begüm | the Faculty of Electrical Engineering and Computer Science, Technische Universität Berlin, Germany | 双分支适配地理空间基础模型，兼顾卫星图像时间序列的空间与时间建模。 | [#102](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/102) |
+| [20261207] Automated Evaluation Framework for Training Remote Sensing Foundation Models | Sarkar Shivangi, Cabrera Heidys, Wickrema Charith, Mace Eliza, Lape Nicole, Kotamraju Sravya, Hughes Eric, Zarrella Guido | The MITRE Corporation | MITRE提出遥感基础模型训练自动化评估框架，覆盖ViT与下游任务。 | [#103](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/103) |
+| [20261207] Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities | Yu Ruiqing, Pan Jiancheng, Liu Yanxing, Wang Jiuniu, Xu Wenjia | State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications；Beijing Key Laboratory of Convergent Communications and Networking Technologies in LEO Satellite Systems；Tsinghua University；City University of Hong Kong | Ground3构建光学-SAR-文本多模态大模型，实现跨模态接地检测。 | [#104](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/104) |
+| [20261207] DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing | Yan Yuhang, Tan Xuning, Yao Junsheng, Yang Bokang, Li Qingyu | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen)；Copyright © 2027, Association for the Advancement of Artificial endpoint-centered supervision limits the auditability of an- | DisasterSAGE以证据到行动学习框架，增强遥感灾害响应的可审计推理。 | [#105](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/105) |
+
+## 🔎 观察
+
+- 超高分遥感与MLLM结合正从直接缩放转向token稀疏化与注意力重分配，效率成为核心约束。
+- 可信AI与基础模型评估同步升温，幻觉抑制和训练过程审计开始进入遥感系统设计。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261108](./202611/20261108.md)
 ## 📌 今日概况
 
@@ -71,40 +111,6 @@ Powered by OpenClaw🦞
 
 - 领域专用基础模型正从通用架构转向异构观测统一表征，海洋与遥感场景同步推进。
 - 视觉语言模型在灾害应急中更强调证据引导与路由机制，以提升推理可信度。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261011](./202610/20261011.md)
-## 📌 今日概况
-
-今日共检索候选论文 110 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
-
-今日论文聚焦遥感基础模型与多模态智能处理，涵盖场景分类、图像复原、SAR重建、公平性评估与自监督表征学习。研究趋势显示，大语言模型与视觉语言模型正加速融入遥感解译，同时扩散模型、智能体机制被用于复杂退化复原与压缩感知重建。公平性基准与时间自监督架构的出现，表明社区开始关注模型鲁棒性、生态偏差与时空表征质量，整体向更可靠、可解释的遥感AI系统演进。
-
-## ✨ 今日亮点
-
-- 多模态大模型与智能体机制加速融入遥感场景分类与图像复原任务
-- 扩散模型与展开优化结合，推动压缩SAR成像重建新范式
-- 遥感基础模型公平性基准与时间自监督表征学习受到关注
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261006] RSJEV: Discriminative Remote Sensing Scene Classification with Multimodal Large Language Models | Si Dongchen, Wang Di, Xu Mingzhen, Zhang Jing, Du Bo, Zhang Liangpei | School of Computer Science, Wuhan University, Wuhan, China (；State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University, Wuhan, China ( | 提出RSJEV方法，利用多模态大语言模型进行判别性遥感场景分类。 | [#65](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/65) |
-| [20261005] EORestore-Agent: Fidelity-Guided Agentic Restoration of Remote Sensing Images with Composite Degradations | Qi Heli, Zhou Zeqi, Yi Jingjun, Liu Kunyi, Lihe Ziyang, Wang Junjue, Yoshie Osamu, Yokoya Naoto | the Graduate School of Information, Production and Systems, Waseda University, Kitakyushu, Fukuoka 808-, Japan；the Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa, Chiba 277-, Japan；the Informatics Institute, University of Amsterdam, Amsterdam XH, The Netherlands；Wuhan University, Wuhan, China | 构建EORestore-Agent，以保真度引导智能体复原复合退化的遥感图像。 | [#66](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/66) |
-| [20261005] Diffusion Meets Unrolling: Compressive SAR Image Reconstruction with Interleaved Learned Corrections | Pappas Odysseas, Andrew C. M. Austin, Mayo Perla, Golbabaee Mohammad, Achim Alin | VI Labs, School of Computer Science, University of Bristol；School of Electrical, Electronic, and Mechanical Engineering, University of Bristol；School of Engineering Mathematics and Technology, University of Bristol | 结合扩散模型与展开优化，实现压缩SAR图像的交错学习校正重建。 | [#67](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/67) |
-| [20261005] FairRSFM: A Biome-Aware Benchmark and Debiasing Framework for Remote Sensing Foundation Models | Md Aminur Hossain, Vaghasiya Omkumar, Rajeev Ranjan Dwivedi, Kurmi Vinod, Banerjee Biplab | Biplab Banerjee 2；Space Applications Centre, ISRO, Ahmedabad, India；Indian Institute of Technology Bombay, India；Indian Institute of Science Education and Research Bhopal | 发布FairRSFM，提供生物群系感知基准与去偏框架评估遥感基础模型。 | [#68](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/68) |
-| [20261005] T-JEPA: A Temporal Joint-Embedding Predictive Architecture for Learning Better Remote Sensing Representations | Peng Bowen, Liu Li, Liu Yongxiang, Li Weijie, Zhou Jie, Liu Zhen | National University of Defense Technology, Changsha, China | 提出T-JEPA，基于时间联合嵌入预测架构学习遥感时空表征。 | [#69](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/69) |
-
-## 🔎 观察
-
-- 多模态大模型正从通用解译向判别性场景分类渗透，但推理效率与领域适配仍是瓶颈。
-- 遥感基础模型评估开始纳入生态公平性维度，提示数据偏差可能影响下游任务可靠性。
 
 ---
 
