@@ -2,6 +2,96 @@
 
 最近三天日报（最新在前）：
 
+# [20261227](./202612/20261227.md)
+## 📌 今日概况
+
+今日共检索候选论文 92 篇；关键词+LLM 智能匹配遥感交叉论文 6 篇；最终纳入日报 6 篇。
+
+今日研究聚焦遥感基础模型与多模态大模型的融合、评测与偏差治理。一方面，层选择融合地理空间基础模型、模型合并基准及零调优开放词汇变化检测，探索多模型能力整合与任务适配；另一方面，指令跟随变化检测、UAV影像与矢量地图的实例级问答评测，以及地理先验偏差的因果干预，推动遥感视觉语言模型向可控、可解释方向发展。整体呈现从单一模型向多模型协同、从性能提升向偏差诊断与统一框架演进的趋势。
+
+## ✨ 今日亮点
+
+- 层选择框架融合地理空间基础模型，探索任务驱动的模型能力组合。
+- 模型合并基准评估多MLLM整合用于地球观测的可行性与局限。
+- 因果干预方法揭示并缓解遥感视觉语言模型中的地理先验偏差。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261224] Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models | Athanasiou Georgios, Carmen Oliver Huidobro, Lange Christian, Arinloye Choukouriyah, Papoutsis Ioannis, Oscar J Pellicier, Gustau Camps Valls, Nikolaos Ioannis Bountos, Nath Shruti, Kai Hendrik Cohrs | National Technical University of Athens；Universitat de València；University of Edinburgh；AIMS Research and Innovation Centre；University of Oxford | 提出Mixture of Earths层选择框架，按任务融合多个地理空间基础模型的中间层特征。 | [#125](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/125) |
+| [20261224] InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection | Wang Haoran, Yang Xu, Yao Jing, Zhang Yang, Chen Zhengchao | State Key Laboratory of Remote Sensing and Digital Earth；Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing 100101, China；University of Chinese Academy of Sciences, Beijing 100049, China；The Hong Kong University of Science and Technology (Guangzhou), Guangzhou 511453, China | 构建统一指令跟随框架InstructCD，以语义查询驱动遥感变化检测，整合多模态大模型能力。 | [#126](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/126) |
+| [20261223] UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps | Deng Zhiyun, Xing Shuo, Case Austin, Su Sichang, Liu Zeping, Cao Qian, Pang Yutian, Clarke John-Paul, Tu Zhengzhong, Mai Gengchen, Sentis Luis | University of Texas at Austin；Texas A\&M University；University of Georgia | 发布UAV-MapVQA基准，评测基础模型在无人机影像与矢量地图间的实例到实体 grounding 问答。 | [#127](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/127) |
+| [20261222] When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs | Kazoom Roie, Leifman George, Beryozkin Genady | Google Research | 分析遥感视觉语言模型的地理先验偏差，采用因果引导与激活修补进行干预校正。 | [#128](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/128) |
+| [20261222] Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing | Li Qingyu, Mou Lichao | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen), Shenzhen, China (；Data Science in Earth Observation, Technische Universität München (TUM), Munich, Germany ( | 系统基准测试多种MLLM合并策略，评估其用于综合地球观测任务的性能与适用性。 | [#129](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/129) |
+| [20261222] TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection | Yang Zongyu, Li Haitao, Yan Li, Yang Yi, Kong Haozhu, Gu Haiyan | Chinese Academy of Surveying and Mapping；School of Geodesy and Geomatics, Wuhan University | 提出TRACE自适应多轨验证方法，实现零调优开放词汇遥感变化检测，基于视觉基础模型。 | [#130](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/130) |
+
+## 🔎 观察
+
+- 多模型融合与合并成为提升遥感基础模型综合能力的重要路径，但任务适配与选择机制仍需系统评测。
+- 遥感视觉语言模型研究正从性能竞赛转向偏差诊断与可控性，因果干预和统一指令框架值得持续关注。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
+# [20261220](./202612/20261220.md)
+## 📌 今日概况
+
+今日共检索候选论文 105 篇；关键词+LLM 智能匹配遥感交叉论文 18 篇；最终纳入日报 17 篇。
+
+今日研究聚焦遥感基础模型与视觉语言模型的应用深化。一方面，模型压缩、通用光学基础模型、InSAR基础模型等方向推动基础模型向高效、跨模态与领域专用发展；另一方面，视觉语言模型与智能体技术被用于地理定位、土地利用表征、光伏评估等任务，强调工具增强与迭代推理。此外，开放词汇分割、变化检测与超分辨率等传统任务持续引入扩散模型与稀疏表示等新方法。整体趋势显示，遥感AI正从单一任务模型向可解释、可交互、多模态融合的通用框架演进。
+
+## ✨ 今日亮点
+
+- 基础模型向压缩、通用化与领域专用（如InSAR）并行发展
+- 视觉语言模型与智能体结合，推动地理定位与地物表征的迭代推理
+- 扩散模型与稀疏表示被引入超分辨率、高光谱恢复与变化检测
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261217] HierGeo: Place-Aware Image-Text Retrieval for Earth Observation | Patle Shubham, Muhammad Zaigham Zaheer, Khan Salman | Mohamed bin Zayed University of Artificial Intelligence | 提出HierGeo，利用地点感知与层次化检索提升对地观测图像-文本匹配精度。 | [#107](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/107) |
+| [20261217] Faster, lighter, better: compressed earth observation foundation models | Ai Mengting, Alice L. Fan, He Xinrui, He Xinyu, Chen Sirui, Han Yikun, Zarekarizi Maggie, Weldemariam Kommy, Tong Hanghang, He Jingrui | University of Illinois Urbana-Champaign | 探索结构化剪枝与校准，实现更轻量高效的对地观测基础模型压缩。 | [#108](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/108) |
+| [20261217] Towards a Universal Optical Foundation Model for Earth Observation | Li Xuyang, Hong Danfeng, Li Chenyu, Chanussot Jocelyn | the Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing, China；School of Electronic, Electrical and Communication Engineering, University of Chinese Academy of Sciences, Beijing, China；School of Automation, Southeast University, Nanjing, China；Univ | 构建光谱与尺度兼容的通用光学基础模型，采用光谱无关分词与多尺度嵌入。 | [#109](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/109) |
+| [20261217] Street to Earth: Image Geo-localization with Earth Embedding Fields | Zeng Zichao, Liu Junyuan, Wang Xinglei, Cheng Yitai, Klemmer Konstantin, Cheng Tao, Haworth James, Boehm Jan | University College London, London, United Kingdom | 利用地球嵌入场将街景图像定位到卫星坐标，实现跨视角地理定位。 | [#110](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/110) |
+| [20261217] Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution | Liu Yunan, Hu Yueming, Wu Man, Li Chen, Yang Hao, Wang Lu | Hainan University, Haikou, China；Hainan Provincial Engineering Research Center for Spatial Data Application, Qionghai, China | 结合细节先验与神经算子的潜在扩散模型，用于连续遥感超分辨率重建。 | [#111](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/111) |
+| [20261216] SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents | Xu Wenrui, Agostini Gabriel, Blumenstock Joshua, Liang Lu, Pierson Emma | Department of Landscape Architecture and Environmental Planning, University of California, Berkeley；Department of Information Science, Cornell Tech, Cornell University；School of Information, University of California, Berkeley；Goldman School of Public Policy, University of California, Berkeley；Department of Electrical Engineering and Computer Sciences, University of California, Berkeley | 用稀疏自编码器与LLM智能体解释地球嵌入，增强地理空间表征可读性。 | [#112](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/112) |
+| [20261216] Hyperspectral Image Restoration with Co-Regularization of Frequency-Specialized Diffusion and Adaptive Graph Group Sparsity | Cai Yifan, Hu Ting, Li Zhe, Feng Jinchao, Zhao Xiaobin, Zhou Nanrun, Tao Ran | University of Science and Technology Beijing, Beijing, China (；School of Electronic and Electrical Engineering, Shanghai University of Engineering Science, Shanghai, China (；Beijing Institute of Technology, Zhuhai, Guangdong, China ( | 联合频率专用扩散与自适应图组稀疏，实现高光谱图像混合噪声恢复。 | [#113](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/113) |
+| [20261215] TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization | Pan Cong, Tang Yueqiang, Li Wentong, Qin Jie | College of Artificial Intelligence, Nanjing University of Aeronautics and Astronautics | 提出免训练密集差分令牌匹配框架，实现无人机-卫星零样本地理定位。 | [#114](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/114) |
+| [20261215] When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation | Dev Atul, Garg Shivank, Gaurav Kumar Nayak | Indian Institute of Technology (IIT) Roorkee | 引入工具增强的迭代感知框架，让视觉语言模型对地观测时进行二次审视。 | [#115](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/115) |
+| [20261215] Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization | Cheng Evania, Ushizima Daniela | Lawrence Berkeley National Laboratory；Georgia Institute of Technology；University of California, San Francisco；University of California, Berkeley | 构建智能体视觉检索增强生成流程，为土地利用表征提供证据支撑。 | [#116](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/116) |
+| [20261215] Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models | Wolf Filip, Rolih Blaž, Luka Čehovin Zajc | The authors are with the University of Ljubljana, Faculty of Computer and Information Science | 重新审视对地观测基础模型的语义分割策略，强调轻量适配与解码器设计。 | [#117](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/117) |
+| [20261215] ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation | Wang Ziyi, Wang Maonan, Wang Ziyao, Zhang Hongyang, Ma Xianping, Man On Pun | School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen；Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong；Faculty of Geosciences and Engineering, Southwest Jiaotong University | 提出推理增强的描述锚定迁移方法，用于开放词汇遥感场景分割。 | [#118](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/118) |
+| [20261215] InFORM: InSAR Foundation Model for Observation and Risk Monitoring | Tiwari Ashutosh, Shirzaei Manoochehr, Lucy Jonathan, Atkins Carmen, Mahmoud Reshadati Jobeni, Dasho Oluwaseyi, Anand Abhishek, Ohenhen Leonard, Werth Susanna | Department of Geosciences, Virginia Tech, Blacksburg, VA, USA；United Nations University Institute for Water, Environment and Health (UNU-INWEH), Richmond Hill, ON, Canada；Department of Earth System Sciences, University of California, Irvine, USA | 构建InSAR基础模型，用于地表形变观测与地质灾害风险监测。 | [#119](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/119) |
+| [20261215] HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning | Wei Kan, Lin Hengyu, Zhu Xukun, Cui Jiahui, Wang Yanru, Sun Lang, Xu Luxiao, Chen Zhan, He Min, Liu Yinglu, Zhou Haoran, Wang Lei, Zhao Xinyu, Yao Jing | Aerospace Information Research Institute (AIR), Chinese Academy of Sciences (CAS), Beijing, China；Key Laboratory of Target Cognition and Application Technology (TCAT), Beijing, China；University of Chinese Academy of Sciences (UCAS), Beijing, China；School of Electronic, Electrical and Communication Engineering, UCAS, Beijing, China；School of Environment, Tsinghua University, Beijing, China；College of Computer Science and Technology, Zhejiang University, Hangzhou, China；School of Computer Science, University of Bristol, Bristol, United Kingdom；Department of Earth System Science, Tsinghua University, Beijing, China；State Key Laboratory of Remote Sensing and Digital Earth, AIR, CAS | 发布多光谱遥感视觉语言基准HelioBench，面向光伏评估与能源推理。 | [#120](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/120) |
+| [20261215] Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection | Wei Kan, Cui Jiahui, Zhu Enze, Luo Yichang, Zhou Haoran, Wang Lei, Zhao Xinyu, Vivone Gemine, Yao Jing | Aerospace Information Research Institute (AIR), Chinese Academy of Sciences (CAS), Beijing, China；Key Laboratory of Target Cognition and Application Technology (TCAT), Beijing, China；University of Chinese Academy of Sciences (UCAS), Beijing, China；School of Electronic, Electrical and Communication Engineering, UCAS, Beijing, China；Institute of Methodologies for Environmental Analysis, National Research Council (CNR-IMAA), Tito, Italy；State Key Laboratory of Remote Sensing and Digital Earth, AIR, CAS | 通过共同特征学习与流匹配，分离多模态遥感变化检测中的真实变化与差异。 | [#121](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/121) |
+| [20261215] GeoCooker: Gain-Aware Recipe Search for Remote Sensing Vision Models | Bai Jin, Wu Bingxian, Yu Zhounan, Zhang Huiyao, Zhang Yidan, Liu Tang, Sun Maosong, Guo Zonghao | University of Chinese Academy of Sciences；Tsinghua University；Autonomous research agents increasingly integrate hy- | 提出增益感知的配方搜索方法，用蒙特卡洛树搜索优化遥感视觉模型配置。 | [#122](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/122) |
+| [20261214] Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives | Xu Qingsong, Li Yao, Jonathan L. Bamber, Xiao Xiang Zhu | the Data Science in Earth Observation, Technical University of Munich, Munich, Germany. (；the China University of Mining and Technology, Xuzhou, China. (；School of Geographical Sciences, University of Bristol, Bristol BS8 1 SS, U.K. ( | 综述多模态基础模型在自然灾害监测与预报中的方法、基准与展望。 | [#123](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/123) |
+
+## ⚠️ 未纳入日报的匹配论文
+
+以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
+
+| 标题 | arXiv | 失败原因 |
+|------|-------|----------|
+| RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation | [2612.25836v1](https://arxiv.org/abs/2612.25836v1) | 质检未通过: 单位为空或无效 |
+
+
+## 🔎 观察
+
+- 基础模型研究正从规模扩张转向效率与领域适配，压缩、通用化与专用化三条路径并行推进。
+- 视觉语言模型与智能体结合成为热点，强调工具调用与迭代推理，提升遥感任务的可解释性与证据 grounding。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261213](./202612/20261213.md)
 ## 📌 今日概况
 
@@ -35,82 +125,6 @@
 
 - 超高分遥感与MLLM结合正从直接缩放转向token稀疏化与注意力重分配，效率成为核心约束。
 - 可信AI与基础模型评估同步升温，幻觉抑制和训练过程审计开始进入遥感系统设计。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261108](./202611/20261108.md)
-## 📌 今日概况
-
-今日共检索候选论文 94 篇；关键词+LLM 智能匹配遥感交叉论文 15 篇；最终纳入日报 15 篇。
-
-今日研究趋势显示，遥感AI正从单一模型构建转向多维度评估与领域适配。一方面，多个工作聚焦于基础模型在特定场景（如甚高分辨率影像、SAR、热带农业）的基准测试与领域专用化，强调跨域泛化和语义一致性。另一方面，视觉语言模型与多智能体系统在遥感问答、灾害响应和城市规划等任务中加速落地，同时生成式AI和训练免费框架为土地覆盖制图与光伏板提取提供新思路。此外，卫星调度与多分辨率搜索等决策优化问题也引入大语言模型辅助。
-
-## ✨ 今日亮点
-
-- 基础模型评估成为热点，涵盖甚高分辨率、SAR和热带作物分割等场景。
-- 视觉语言模型与多智能体系统在遥感问答、灾害响应和城市规划中加速应用。
-- 生成式AI与训练免费框架推动土地覆盖制图和光伏板提取的零样本落地。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261105] When GeoFMs Meet VHR: Benchmarking Foundation Models on Very High Resolution Earth Observation Imagery | Kshitij Raj Sharma, Adorni Pierre, Pham Minh-Tan, Tiede Dirk, Lefèvre Sébastien | Universit\'e Bretagne Sud, IRISA, France；University of Salzburg, Department of Geoinformatics, Austria；UiT The Arctic University of Norway, Troms, Norway | 系统评测地理基础模型在甚高分辨率遥感影像上的迁移性能与局限性。 | [#79](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/79) |
-| [20261104] Benchmarking Fine-Grained Visual Reasoning for Remote Sensing in Urban Management | Zhang Jiawei, Cai Rizhao, Guan Dayan | School of Electronics and Information Engineering, Harbin Institute of Technology | 构建面向城市管理的遥感细粒度视觉推理基准，评估多模态大模型能力。 | [#80](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/80) |
-| [20261104] XuanJian-DINOSAR: A SAR Foundation Model Based on Global and Local Semantic Consistency | Wu Chunxiao, Huang Huixin, Pan Jialei, Liang Qiang, Wu Tao, Wu Cheng, Huang Long, Li Yuanji, Cheng Qiang, Liu Aifang, Xia Linghao, Zhang Rui | National Key Laboratory of Radar Detection and Sensing, Nanjing 210039 | 提出基于全局与局部语义一致性的SAR基础模型，融合DINOv2与掩码图像建模。 | [#81](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/81) |
-| [20261104] Generative AI for urban planning: synthesizing land-use maps with satellite imagery via DualControlNet | Song Qingqi, Chen Yuzhou, Hu Lingqian, Wang Shenhao | Department of Urban and Regional Planning, University of Florida；College of Architecture, Texas A&M University | 利用DualControlNet从卫星影像生成土地利用图，辅助城市规划。 | [#82](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/82) |
-| [20261103] GeoDIVE: Geospatial Descent Informed by Value Estimation | Iqbal Hamza, Cher Dan, Xing Eric, Kolouju Pranavi, Stylianou Abby, Pless Robert, Jacobs Nathan | Saint Louis University, USA；The George Washington University, USA；open-vocabulary text queries, GeoDIVE matches exhauscity block warrants descent before any school is visible；resolution, and a school hiding in one of its children barely | 提出GeoDIVE，基于价值估计的多分辨率地理空间搜索方法。 | [#83](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/83) |
-| [20261103] PLANTEUR: A Crop-Type Segmentation Benchmark for Tropical Regions | Wolters Piper, Tseng Gabriel, Bastani Favyen, Redmon Joseph, Zhang Yawen, Sablon Hadrien, Shah Ando | Allen Institute for AI | 发布热带地区作物类型分割基准，强调跨区域泛化评估。 | [#84](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/84) |
-| [20261103] High-fidelity training-free photovoltaic module mapping from multi-view UAV imagery | Duan WenHao, Chen Qi, Zhang Penglei, Deng Ruizhe, Guo Zhiling, Zhang Haoran, Chen Yuntian | School of Geography and Information Engineering, China University of Geosciences；Ningbo Institute of Digital Twin, Eastern Institute of；Zhejiang Key Laboratory of Industrial Intelligence and Digital Twin, Eastern Institute of；Department of Building Environment and Energy Engineering, The Hong Kong；Polytechnic University, Kowloon, Hong Kong, China；School of Urban Planning and Design, Peking University, Shenzhen, 518055, China | 提出无需训练的多视角无人机光伏组件高保真制图框架。 | [#85](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/85) |
-| [20261103] GeoFaham: Domain-Specialized Multi-Agent Geospatial Analytics for Disaster Response | Muhammad Sohail Danish, Gilles Q. Hacheme, Zaytar Akram, Satej S. Soman, Becker-Reshef Inbal, Juan Lavista Ferres, Khan Salman, Girmaw Abebe Tadesse | AI for Good Lab；Microsoft AI for Good Lab；Mohamed bin Zayed University of Artificial Intelligence；For example, determining whether hospitals near a flood remain potentially accessible requires | 构建领域专用多智能体地理空间分析系统，用于灾害响应。 | [#86](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/86) |
-| [20261103] Large Language Model-Assisted Adaptive Heuristic Search for Agile Earth Observation Satellite Scheduling | Wang He, Liu Yeye, Li Ruijie, Jiang Xuemei, Wu Junyu, Lining Liu Zhuoqi Man, Li Tao, Song Yanjie | College of Intelligent Science and Engineering, Harbin Engineering University, Harbin, China (；School of Electrical and Control Engineering, North University of China, Taiyuan, China (；State Key Laboratory-Robot Research Institute, HIT, Harbin, Heilongjiang,, China (；School of Information Science and Technology, Dalian Maritime University, Dalian, China ( | 利用大语言模型辅助自适应启发式搜索，求解敏捷对地观测卫星调度。 | [#87](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/87) |
-| [20261103] OSGR: Observation-Support Graph Reasoning for Earth Observation Question Answering | Yu Dazhou, Wang Zerong, Bao Riyang, Li Longxiang, Liu Yang, Zhao Liang | Emory University；Georgia State University | 提出观测支持图推理方法，增强对地观测问答中的时空约束建模。 | [#88](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/88) |
-| [20261102] ASCoR: Asymmetric Semantic-Spatial Learning for Remote Sensing Domain Generalization | Wang Zitong, Lyu Shuchang, Li Meng, Wang Qiang, Cheng Guangliang, Shi Zhenwei | Beihang University；University of Science and Technology Beijing；University of Liverpool；Guangdong Electronic Information Engineering Research Institute, University of Electronic Science and Technology of China | 提出非对称语义-空间学习框架，提升遥感语义分割的域泛化能力。 | [#89](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/89) |
-| [20261102] EO-Jev: Decision Model for Earth Observation | Mohamed Atef Abouelhadid, Diaa Addeen Abuhani, Muhammad Akhtar Munir, Fahad Shahbaz Khan, Khan Salman | Mohamed Bin Zayed University of Artificial Intelligence；Massachusetts Institute of Technology；Australian National University；Linköping University Sweden | 构建面向对地观测的决策模型EO-Jev，结合视觉语言模型与低秩微调。 | [#90](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/90) |
-| [20261102] ArabGeoText: Tool-Augmented Vision-Language Models for Arabic Geospatial Text Spotting | Bazi Yakoub, Alsaleh Sarah, Mohamad M. Al Rahhal, Mohamed A. Mekhtiche, Zuair Mansour | the Computer Engineering Department, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia (；the Applied Computer Science Department, College of Applied Computer Science, King Saud University, Riyadh, Saudi Arabia ( | 发布阿拉伯语地理空间文本定位基准，并采用工具增强视觉语言模型。 | [#91](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/91) |
-| [20261102] Bridging Low-Level Image Fusion and High-Level Semantic Understanding | Dong Guangyuan, Shen Lingdong, Zhang Xudong, Jing Haodong, Wang Haoyu, Li Zihao, Ying Zonghao, Song Ziyu, Liu Shenghao, Luo Jiachen, Zhang Hao | Peking University；Xi'an Jiaotong University；Nankai University；Institute of Automation, Chinese Academy of Sciences | 桥接低层图像融合与高层语义理解，实现语言条件生成与对比学习。 | [#92](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/92) |
-| [20261102] Latent Spectral Prompting for Multimodal Hyperspectral Object Tracking | Cai Wangshu, Zhou Jun, Wang Lei, Mohammad Aminul Islam, Han Xu, Paliwal Kuldip | Griffith University, Australia；East China Normal University, China；Bangladesh Agricultural University, Bangladesh | 提出潜在光谱提示方法，弥合RGB与高光谱域差距以提升目标跟踪。 | [#93](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/93) |
-
-## 🔎 观察
-
-- 基础模型评测从通用性能转向场景化诊断，甚高分辨率与SAR等专用基准将推动模型选型与改进。
-- 视觉语言模型与智能体系统正从问答走向决策与调度，但领域知识注入和可解释性仍是落地关键。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261025](./202610/20261025.md)
-## 📌 今日概况
-
-今日共检索候选论文 85 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
-
-今日论文聚焦遥感与地球观测中的多模态基础模型与视觉语言模型。综述系统梳理数据驱动的遥感视觉语言模型进展，强调数据构建与微调策略；海洋基础模型YingLan面向异构观测统一表征，体现领域专用基础模型趋势；灾害问答研究提出证据引导的双系统路由，探索视觉语言模型在应急场景的可靠推理。整体呈现从通用模型向领域适配与任务可信方向发展的态势。
-
-## ✨ 今日亮点
-
-- 遥感视觉语言模型综述系统梳理数据驱动方法与微调策略
-- YingLan构建多模态海洋基础模型统一异构观测表征
-- 灾害问答引入证据引导双系统路由提升视觉推理可靠性
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261022] Data-Driven Vision-Language Models for Remote Sensing: A Survey | Zhou Yue, Zhao Shujun, Yang Xue, Li Ruigang, Zhang Tianwen, Lan Mengcheng, Chen Chaofeng, Ma Lingfei, He Hongjie, Li Jonathan | School of Automation and Intelligent Sensing, Shanghai Jiao Tong University, Shanghai, China (；School of GeoAI and Hindon STAI Institute, Key Laboratory of Geographic Information Science (Ministry of Education), East China Normal University, Shanghai, China (；Southeast University, China；Southwest Jiaotong University, China；Nanyang Technological University, Singapore；Wuhan University, China；University of Waterloo, Cananda | 系统综述数据驱动遥感视觉语言模型，涵盖数据集构建、模型微调与评测。 | [#71](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/71) |
-| [20261021] YingLan: A Multimodal Ocean Foundation Model for Unified Representation Learning from Heterogeneous Observations | Jia Sen, Wei Siqi, Wang Junyu, Lv Zijun, Liu Pan, Xu Meng, Fu Xiyou, Sun Yuxi, Liu Qiang, Zhang Shuyu, Mu Lin | College of Computer Science and Software Engineering, Shenzhen University；College of Life Sciences and Oceanography, Shenzhen University | 提出YingLan多模态海洋基础模型，统一学习异构观测的时空表征。 | [#72](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/72) |
-| [20261021] DisasterRoute: Evidence-Guided Dual-System Routing for Visual Disaster Question Answering | Zhang Tan, Deng Xing, Zhang Lu, Zhu Xiaofeng, Hu Ping | Hainan University；existing research primarily focuses on improv- Headscarp | 面向无人机灾害视觉问答，设计证据引导的双系统路由推理框架。 | [#73](https://github.com/ouc-xuanyu/RS-PaperClaw/issues/73) |
-
-## 🔎 观察
-
-- 领域专用基础模型正从通用架构转向异构观测统一表征，海洋与遥感场景同步推进。
-- 视觉语言模型在灾害应急中更强调证据引导与路由机制，以提升推理可信度。
 
 ---
 
